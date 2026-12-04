@@ -188,7 +188,6 @@ ImageLab was developed as a Digital Image Processing project to implement and ex
 
 It brings multiple image-processing operations and image-analysis tools together in one interface, making it easier to experiment with different techniques and observe their effects on digital images.
 
----
 
 ## License
 
