@@ -190,4 +190,7 @@ It brings multiple image-processing operations and image-analysis tools together
 
 ---
 
-**Developed as an academic Digital Image Processing project.**
+## License
+
+This project is licensed under Apache License 2.0. See the LICENSE file for details.
+
